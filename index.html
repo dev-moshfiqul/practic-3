@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Johnson - Creative Designer & Developer</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#57b5e7',secondary:'#8dd3c7'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+    </style>
+</head>
+<body class="bg-white">
+    <header class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-gray-100 z-50">
+        <nav class="flex items-center justify-between px-8 py-4 max-w-7xl mx-auto">
+            <div class="font-['Pacifico'] text-2xl text-gray-900">Alex Johnson</div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-gray-700 hover:text-primary transition-colors">Home</a>
+                <a href="#about" class="text-gray-700 hover:text-primary transition-colors">About</a>
+                <a href="#portfolio" class="text-gray-700 hover:text-primary transition-colors">Portfolio</a>
+                <a href="#services" class="text-gray-700 hover:text-primary transition-colors">Services</a>
+                <a href="#contact" class="text-gray-700 hover:text-primary transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden w-8 h-8 flex items-center justify-center">
+                <i class="ri-menu-line text-xl"></i>
+            </button>
+        </nav>
+    </header>
+
+    <section id="home" class="min-h-screen flex items-center relative overflow-hidden" style="background-image: url('https://readdy.ai/api/search-image?query=Modern%20creative%20workspace%20with%20clean%20white%20desk%2C%20laptop%2C%20design%20tools%2C%20natural%20lighting%2C%20minimalist%20aesthetic%2C%20professional%20photography%20studio%20setup%2C%20soft%20shadows%2C%20contemporary%20interior%20design%2C%20inspiring%20creative%20environment&width=1920&height=1080&seq=hero001&orientation=landscape'); background-size: cover; background-position: center;">
+        <div class="absolute inset-0 bg-white/80"></div>
+        <div class="relative w-full px-8 max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
+                        Creative Designer & 
+                        <span class="text-primary">Developer</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 leading-relaxed">
+                        Crafting exceptional digital experiences through innovative design and clean code. 
+                        I bring ideas to life with passion, precision, and purpose.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="px-8 py-4 bg-primary text-white !rounded-button whitespace-nowrap hover:bg-primary/90 transition-colors">
+                            View My Work
+                        </button>
+                        <button class="px-8 py-4 border-2 border-gray-300 text-gray-700 !rounded-button whitespace-nowrap hover:border-primary hover:text-primary transition-colors">
+                            Get In Touch
+                        </button>
+                    </div>
+                </div>
+                <div class="flex justify-center lg:justify-end">
+                    <div class="w-80 h-80 rounded-full overflow-hidden border-4 border-white shadow-2xl">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20portrait%20of%20creative%20designer%2C%20confident%20smile%2C%20modern%20casual%20attire%2C%20clean%20studio%20lighting%2C%20warm%20and%20approachable%20expression%2C%20high%20quality%20professional%20photography&width=400&height=400&seq=portrait001&orientation=squarish" alt="Alex Johnson" class="w-full h-full object-cover object-top">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">About Me</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    With over 8 years of experience in design and development, I specialize in creating 
+                    digital solutions that are both beautiful and functional.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-6">
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        I'm a passionate creative professional who believes in the power of good design 
+                        to solve complex problems. My journey began with graphic design, evolved through 
+                        web development, and now encompasses full-stack digital solutions.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        When I'm not crafting digital experiences, you'll find me exploring new design 
+                        trends, contributing to open-source projects, or mentoring aspiring designers 
+                        and developers.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-8 mt-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary">150+</div>
+                            <div class="text-gray-600">Projects Completed</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-primary">50+</div>
+                            <div class="text-gray-600">Happy Clients</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="skill-item">
+                        <div class="flex justify-between mb-2">
+                            <span class="text-gray-700 font-medium">UI/UX Design</span>
+                            <span class="text-gray-600">95%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-primary h-3 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="flex justify-between mb-2">
+                            <span class="text-gray-700 font-medium">Frontend Development</span>
+                            <span class="text-gray-600">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-primary h-3 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="flex justify-between mb-2">
+                            <span class="text-gray-700 font-medium">Brand Identity</span>
+                            <span class="text-gray-600">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-primary h-3 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="flex justify-between mb-2">
+                            <span class="text-gray-700 font-medium">Mobile Development</span>
+                            <span class="text-gray-600">80%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-3">
+                            <div class="bg-primary h-3 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">My Portfolio</h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    A showcase of my recent work across various disciplines
+                </p>
+                
+                <div class="flex flex-wrap justify-center gap-4 mb-12">
+                    <button class="px-6 py-2 bg-primary text-white !rounded-button whitespace-nowrap filter-btn active" data-filter="all">
+                        All Projects
+                    </button>
+                    <button class="px-6 py-2 bg-gray-100 text-gray-700 !rounded-button whitespace-nowrap filter-btn hover:bg-primary hover:text-white transition-colors" data-filter="web">
+                        Web Design
+                    </button>
+                    <button class="px-6 py-2 bg-gray-100 text-gray-700 !rounded-button whitespace-nowrap filter-btn hover:bg-primary hover:text-white transition-colors" data-filter="mobile">
+                        Mobile Apps
+                    </button>
+                    <button class="px-6 py-2 bg-gray-100 text-gray-700 !rounded-button whitespace-nowrap filter-btn hover:bg-primary hover:text-white transition-colors" data-filter="branding">
+                        Branding
+                    </button>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                <div class="portfolio-item group cursor-pointer" data-category="web">
+                    <div class="relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=Modern%20e-commerce%20website%20design%20mockup%2C%20clean%20interface%2C%20product%20showcase%2C%20professional%20layout%2C%20desktop%20and%20mobile%20responsive%20design%2C%20contemporary%20web%20design%20aesthetics&width=600&height=400&seq=project001&orientation=landscape" alt="E-commerce Platform" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h3 class="text-xl font-bold mb-2">E-commerce Platform</h3>
+                                <p class="mb-4">Modern online shopping experience</p>
+                                <button class="px-4 py-2 bg-white text-primary !rounded-button whitespace-nowrap">
+                                    View Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item group cursor-pointer" data-category="mobile">
+                    <div class="relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=Mobile%20app%20interface%20design%2C%20fitness%20tracking%20application%2C%20clean%20UI%20elements%2C%20modern%20smartphone%20mockup%2C%20health%20and%20wellness%20app%20design%2C%20user-friendly%20interface&width=600&height=400&seq=project002&orientation=landscape" alt="Fitness Tracking App" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h3 class="text-xl font-bold mb-2">Fitness Tracking App</h3>
+                                <p class="mb-4">Health & wellness mobile solution</p>
+                                <button class="px-4 py-2 bg-white text-primary !rounded-button whitespace-nowrap">
+                                    View Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item group cursor-pointer" data-category="branding">
+                    <div class="relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=Brand%20identity%20design%20showcase%2C%20logo%20design%2C%20business%20cards%2C%20letterhead%2C%20cohesive%20brand%20materials%2C%20professional%20branding%20package%2C%20modern%20corporate%20identity&width=600&height=400&seq=project003&orientation=landscape" alt="Brand Identity Design" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h3 class="text-xl font-bold mb-2">Brand Identity Design</h3>
+                                <p class="mb-4">Complete corporate rebrand</p>
+                                <button class="px-4 py-2 bg-white text-primary !rounded-button whitespace-nowrap">
+                                    View Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item group cursor-pointer" data-category="web">
+                    <div class="relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=Restaurant%20website%20design%2C%20food%20photography%2C%20elegant%20menu%20layout%2C%20reservation%20system%20interface%2C%20hospitality%20web%20design%2C%20appetizing%20food%20presentation&width=600&height=400&seq=project004&orientation=landscape" alt="Restaurant Website" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h3 class="text-xl font-bold mb-2">Restaurant Website</h3>
+                                <p class="mb-4">Elegant dining experience online</p>
+                                <button class="px-4 py-2 bg-white text-primary !rounded-button whitespace-nowrap">
+                                    View Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item group cursor-pointer" data-category="mobile">
+                    <div class="relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=Travel%20planning%20mobile%20app%2C%20destination%20discovery%20interface%2C%20booking%20system%2C%20travel%20itinerary%20design%2C%20vacation%20planning%20application%2C%20wanderlust%20inspiring%20design&width=600&height=400&seq=project005&orientation=landscape" alt="Travel Planning App" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h3 class="text-xl font-bold mb-2">Travel Planning App</h3>
+                                <p class="mb-4">Your perfect trip companion</p>
+                                <button class="px-4 py-2 bg-white text-primary !rounded-button whitespace-nowrap">
+                                    View Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item group cursor-pointer" data-category="branding">
+                    <div class="relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://readdy.ai/api/search-image?query=Tech%20startup%20branding%20package%2C%20modern%20logo%20design%2C%20digital%20brand%20guidelines%2C%20innovative%20technology%20company%20identity%2C%20sleek%20business%20materials%2C%20contemporary%20brand%20design&width=600&height=400&seq=project006&orientation=landscape" alt="Tech Startup Branding" class="w-full h-64 object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-primary/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-center text-white">
+                                <h3 class="text-xl font-bold mb-2">Tech Startup Branding</h3>
+                                <p class="mb-4">Innovation meets design</p>
+                                <button class="px-4 py-2 bg-white text-primary !rounded-button whitespace-nowrap">
+                                    View Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">My Services</h2>
+                <p class="text-xl text-gray-600">
+                    Comprehensive digital solutions tailored to your needs
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-palette-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">UI/UX Design</h3>
+                    <p class="text-gray-600 mb-6">
+                        Creating intuitive and engaging user experiences through thoughtful design 
+                        and user research.
+                    </p>
+                    <div class="text-primary font-semibold">Starting at $2,500</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-code-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Web Development</h3>
+                    <p class="text-gray-600 mb-6">
+                        Building responsive, fast, and scalable websites using modern technologies 
+                        and best practices.
+                    </p>
+                    <div class="text-primary font-semibold">Starting at $3,500</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-smartphone-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Mobile Apps</h3>
+                    <p class="text-gray-600 mb-6">
+                        Developing native and cross-platform mobile applications for iOS and 
+                        Android devices.
+                    </p>
+                    <div class="text-primary font-semibold">Starting at $5,000</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-paint-brush-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Brand Identity</h3>
+                    <p class="text-gray-600 mb-6">
+                        Crafting memorable brand identities that resonate with your target 
+                        audience and stand out.
+                    </p>
+                    <div class="text-primary font-semibold">Starting at $2,000</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-search-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">SEO Optimization</h3>
+                    <p class="text-gray-600 mb-6">
+                        Improving your website's visibility and ranking in search engines 
+                        through proven strategies.
+                    </p>
+                    <div class="text-primary font-semibold">Starting at $1,500</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-customer-service-line text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Consulting</h3>
+                    <p class="text-gray-600 mb-6">
+                        Strategic guidance on digital transformation, technology choices, 
+                        and project planning.
+                    </p>
+                    <div class="text-primary font-semibold">$150/hour</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">What Clients Say</h2>
+                <p class="text-xl text-gray-600">
+                    Testimonials from satisfied clients around the world
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20business%20woman%20headshot%2C%20confident%20smile%2C%20corporate%20attire%2C%20executive%20portrait%2C%20modern%20office%20background%2C%20approachable%20business%20leader&width=80&height=80&seq=client001&orientation=squarish" alt="Sarah Mitchell" class="w-16 h-16 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Sarah Mitchell</h4>
+                            <p class="text-gray-600">CEO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Alex delivered an exceptional website that exceeded our expectations. 
+                        The design is beautiful, functional, and has significantly improved our 
+                        conversion rates."
+                    </p>
+                    <div class="flex text-yellow-400 mt-4">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20businessman%20portrait%2C%20friendly%20expression%2C%20suit%20and%20tie%2C%20corporate%20headshot%2C%20confident%20business%20executive%2C%20modern%20office%20setting&width=80&height=80&seq=client002&orientation=squarish" alt="Michael Chen" class="w-16 h-16 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Michael Chen</h4>
+                            <p class="text-gray-600">Founder, GreenEats</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Working with Alex was a pleasure. He understood our vision perfectly 
+                        and created a brand identity that truly represents who we are. 
+                        Highly recommended!"
+                    </p>
+                    <div class="flex text-yellow-400 mt-4">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20woman%20entrepreneur%2C%20creative%20industry%20leader%2C%20stylish%20business%20attire%2C%20confident%20portrait%2C%20modern%20workspace%20background%2C%20innovative%20business%20owner&width=80&height=80&seq=client003&orientation=squarish" alt="Emma Rodriguez" class="w-16 h-16 rounded-full object-cover object-top mr-4">
+                        <div>
+                            <h4 class="font-bold text-gray-900">Emma Rodriguez</h4>
+                            <p class="text-gray-600">Creative Director, Bloom Agency</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Alex's mobile app design for our client was outstanding. The user 
+                        experience is seamless, and the interface is both beautiful and 
+                        intuitive. Great work!"
+                    </p>
+                    <div class="flex text-yellow-400 mt-4">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Let's Work Together</h2>
+                <p class="text-xl text-gray-600">
+                    Ready to bring your ideas to life? Get in touch and let's create something amazing.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="ri-mail-line text-xl text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-900 mb-2">Email</h3>
+                            <p class="text-gray-600">alex.johnson@email.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="ri-phone-line text-xl text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-900 mb-2">Phone</h3>
+                            <p class="text-gray-600">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i class="ri-map-pin-line text-xl text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-gray-900 mb-2">Location</h3>
+                            <p class="text-gray-600">San Francisco, CA</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-8">
+                        <h3 class="font-bold text-gray-900 mb-4">Follow Me</h3>
+                        <div class="flex space-x-4">
+                            <a href="#" class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="ri-linkedin-fill text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="ri-twitter-fill text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="ri-dribbble-fill text-xl"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                <i class="ri-github-fill text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="bg-white p-8 rounded-xl shadow-lg space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Your name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Project Type</label>
+                        <div class="relative">
+                            <button type="button" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm text-left bg-white flex items-center justify-between" id="project-type-btn">
+                                <span>Select project type</span>
+                                <i class="ri-arrow-down-s-line"></i>
+                            </button>
+                            <div class="absolute top-full left-0 w-full bg-white border border-gray-300 rounded-lg mt-1 shadow-lg hidden z-10" id="project-type-dropdown">
+                                <div class="py-2">
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm project-type-option" data-value="web">Web Design</button>
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm project-type-option" data-value="mobile">Mobile App</button>
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm project-type-option" data-value="branding">Branding</button>
+                                    <button type="button" class="w-full px-4 py-2 text-left hover:bg-gray-50 text-sm project-type-option" data-value="consulting">Consulting</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                        <textarea rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full px-8 py-4 bg-primary text-white !rounded-button whitespace-nowrap hover:bg-primary/90 transition-colors">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="font-['Pacifico'] text-2xl mb-4">Alex Johnson</div>
+                    <p class="text-gray-400 mb-6 max-w-md">
+                        Creative designer and developer passionate about crafting exceptional 
+                        digital experiences that make a difference.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-dribbble-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="ri-github-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="#portfolio" class="hover:text-white transition-colors">Portfolio</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">UI/UX Design</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Web Development</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Mobile Apps</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Brand Identity</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Consulting</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Alex Johnson. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="navigation-scroll">
+        document.addEventListener('DOMContentLoaded', function() {
+            const header = document.querySelector('header');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    header.classList.add('bg-white/95');
+                } else {
+                    header.classList.remove('bg-white/95');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+                    if (targetSection) {
+                        const offsetTop = targetSection.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+    <script id="portfolio-filter">
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const filter = this.getAttribute('data-filter');
+                    
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-primary', 'text-white');
+                        b.classList.add('bg-gray-100', 'text-gray-700');
+                    });
+                    
+                    this.classList.remove('bg-gray-100', 'text-gray-700');
+                    this.classList.add('bg-primary', 'text-white');
+                    
+                    portfolioItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+    <script id="project-type-dropdown">
+        document.addEventListener('DOMContentLoaded', function() {
+            const projectTypeBtn = document.getElementById('project-type-btn');
+            const projectTypeDropdown = document.getElementById('project-type-dropdown');
+            const projectTypeOptions = document.querySelectorAll('.project-type-option');
+            
+            projectTypeBtn.addEventListener('click', function() {
+                projectTypeDropdown.classList.toggle('hidden');
+            });
+            
+            projectTypeOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    const value = this.getAttribute('data-value');
+                    const text = this.textContent;
+                    projectTypeBtn.querySelector('span').textContent = text;
+                    projectTypeDropdown.classList.add('hidden');
+                });
+            });
+            
+            document.addEventListener('click', function(e) {
+                if (!projectTypeBtn.contains(e.target) && !projectTypeDropdown.contains(e.target)) {
+                    projectTypeDropdown.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+   
+</script>
+</html>
